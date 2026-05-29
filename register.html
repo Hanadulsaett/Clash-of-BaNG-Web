@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Clash of BaNG</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Clan Registration</h1>
+        <p>Enlist in the Clash of BaNG Army</p>
+    </header>
+
+   <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="troops.html">Troops</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="register.html">Register</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="form-container">
+            <h2 style="text-align: center; margin-bottom: 20px; font-size: 2rem;">Join Our Ranks</h2>
+            <div id="error-msg" class="error-msg"></div>
+            
+            <form id="registerForm">
+                <div class="form-group">
+                    <label>Warrior Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your in-game name">
+                </div>
+                
+                <div class="form-group">
+                    <label>Email Scroll (Address):</label>
+                    <input type="text" id="email" name="email" placeholder="e.g., warrior@clash.com">
+                </div>
+                
+                <div class="form-group">
+                    <label>Age (Years of Battle):</label>
+                    <input type="number" id="age" name="age" placeholder="Must be at least 10">
+                </div>
+                
+                <div class="form-group">
+                    <label>Gender:</label>
+                    <input type="radio" id="male" name="gender" value="Male"> 
+                    <span class="radio-label">Male</span>
+                    <input type="radio" id="female" name="gender" value="Female"> 
+                    <span class="radio-label">Female</span>
+                </div>
+                
+                <div class="form-group">
+                    <label>Favorite Troop:</label>
+                    <select id="troop" name="troop">
+                        <option value="">-- Choose Your Companion --</option>
+                        <option value="Dark Knight">Dark Knight</option>
+                        <option value="Shadow Archer">Shadow Archer</option>
+                        <option value="Golem King">Golem King</option>
+                        <option value="Mystic Healer">Mystic Healer</option>
+                        <option value="Electro Dragon">Electro Dragon</option>
+                        <option value="Goblin Rogue">Goblin Rogue</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label>Oath / Reason to Join:</label>
+                    <textarea id="reason" name="reason" rows="4" placeholder="Speak your oath here... (Min 20 characters)"></textarea>
+                </div>
+                
+                <button type="submit">Submit Registration</button>
+            </form>
+        </div>
+    </main>
+    <script src="js/script.js"></script>
+</body>
+</html>
